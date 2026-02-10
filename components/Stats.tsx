@@ -32,7 +32,7 @@ const stats = [
 
 const testimonials = [
   {
-    quote: "Nexus AI transformed our entire workflow. The speed and accuracy are unmatched.",
+    quote: "XFLOW AI transformed our entire workflow. The speed and accuracy are unmatched.",
     author: "Sara Den",
     role: "CTO @ AI Go",
     avatar: "SD",

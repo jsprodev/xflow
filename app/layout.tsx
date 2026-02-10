@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Nexus AI - The Future of Intelligence",
+  title: "XFLOW - AI-Powered Automation for the Future",
   description: "Revolutionary AI platform that transforms how businesses operate. Join the future today.",
   keywords: ["AI", "SaaS", "Machine Learning", "Automation", "Future Tech"],
 };
@@ -14,9 +14,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className="grain">
-        {children}
-      </body>
+      <body className="grain">{children}</body>
     </html>
   );
 }
